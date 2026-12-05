@@ -1,13 +1,29 @@
+import { useState } from "react";
+
 export default function TarjetaPlatillo({ platillo }) {
+  const [errorImagen, setErrorImagen] = useState(false);
+
   return (
     <article className="group bg-white rounded-2xl border border-stone-200/90 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col">
       <div className="relative h-48 w-full overflow-hidden bg-stone-100">
-        <img
-          src={platillo.imagen}
-          alt={platillo.nombre}
-          loading="lazy"
-          className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
-        />
+        {!errorImagen && platillo.imagen ? (
+          <img
+            src={platillo.imagen}
+            alt={platillo.nombre}
+            loading="lazy"
+            onError={() => setErrorImagen(true)}
+            className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
+          />
+        ) : (
+          <div className="h-full w-full flex flex-col items-center justify-center bg-stone-200/70 text-stone-500 px-4 text-center">
+            <span className="text-xs uppercase tracking-widest font-semibold">
+              {platillo.categoria}
+            </span>
+            <span className="text-xs mt-1 text-stone-400">
+              Foto próximamente
+            </span>
+          </div>
+        )}
 
         {platillo.etiqueta && (
           <span className="absolute top-3 left-3 bg-stone-900/85 backdrop-blur-xs text-amber-200 text-xs font-medium tracking-wide px-3 py-1 rounded-full">
