@@ -1,4 +1,4 @@
-import { restauranteInfo } from "../data/menuData";
+import { restauranteInfo } from "../data/restauranteData";
 
 export default function PiePagina() {
   const anioActual = new Date().getFullYear();

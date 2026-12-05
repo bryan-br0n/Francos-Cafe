@@ -1,4 +1,4 @@
-import { restauranteInfo } from "../data/menuData";
+import { restauranteInfo } from "../data/restauranteData";
 
 function formatearHora(hora24) {
   const periodo = hora24 >= 12 ? "PM" : "AM";
