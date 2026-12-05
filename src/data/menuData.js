@@ -27,7 +27,7 @@ export const platillosMenu = [
     descripcion: "Preparado con pimiento morrón, cebolla, papas, tomate y queso.",
     etiqueta: "All Day",
     disponible: true,
-    imagen: ""
+    imagen: "../../public/fotos/super-burrito-veggie.jpg"
   },
   {
     id: 3,
