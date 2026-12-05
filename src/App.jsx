@@ -1,6 +1,8 @@
 import { useState, useMemo } from "react";
 import Encabezado from "./components/Encabezado";
 import TarjetaPlatillo from "./components/TarjetaPlatillo";
+import UbicacionContacto from "./components/UbicacionContacto";
+import PiePagina from "./components/PiePagina";
 import { categoriasMenu, platillosMenu } from "./data/menuData";
 
 export default function App() {
@@ -100,7 +102,11 @@ export default function App() {
             ))}
           </section>
         )}
+
+        <UbicacionContacto />
       </main>
+
+      <PiePagina />
     </div>
   );
 }
