@@ -247,7 +247,7 @@ export const platillosMenu = [
     descripcion: "Burrito grande con papas, huevo, queso y tu elección de jamón, tocino, salchicha o hot link.",
     etiqueta: null,
     disponible: true,
-    imagen: ""
+    imagen: "/fotos/bacon-wrap.jpg"
   },
   {
     id: 25,
