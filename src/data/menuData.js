@@ -217,7 +217,7 @@ export const platillosMenu = [
     descripcion: "Dos hotcakes/pancakes servidos con miel/jarabe.",
     etiqueta: "Especial",
     disponible: true,
-    imagen: "/fotos/category-breakfast.jpg"
+    imagen: "/fotos/two-pancakes.jpeg"
   },
   {
     id: 22,
