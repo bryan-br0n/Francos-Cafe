@@ -797,7 +797,7 @@ export const platillosMenu = [
     descripcion: "Seis taquitos de res. Combo por $10.00 (papas, ensalada chica o chips y bebida chica).",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/chicken-finger-food.jpg"
+    imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
     id: 80,
@@ -807,7 +807,7 @@ export const platillosMenu = [
     descripcion: "Cinco taquitos de pollo. Combo por $10.00 (papas, ensalada chica o chips y bebida chica).",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/chicken-finger-food.jpg"
+    imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
     id: 81,
@@ -817,7 +817,7 @@ export const platillosMenu = [
     descripcion: "Canasta de camarones acompañada de papas fritas.",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/chicken-finger-food.jpg"
+    imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
     id: 82,
@@ -827,7 +827,7 @@ export const platillosMenu = [
     descripcion: "Porción individual de camarones.",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/chicken-finger-food.jpg"
+    imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
     id: 83,
@@ -837,7 +837,7 @@ export const platillosMenu = [
     descripcion: "Tres piezas de chicken tenders. Combo por $10.00.",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/chicken-finger-food.jpg"
+    imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
     id: 84,
@@ -847,7 +847,7 @@ export const platillosMenu = [
     descripcion: "Seis piezas de chicken tenders. Combo por $12.00.",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/chicken-finger-food.jpg"
+    imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
     id: 85,
@@ -857,7 +857,7 @@ export const platillosMenu = [
     descripcion: "Seis jalapeño poppers. Combo por $8.00.",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/chicken-finger-food.jpg"
+    imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
     id: 86,
@@ -867,7 +867,7 @@ export const platillosMenu = [
     descripcion: "Seis bastones de queso mozzarella empanizados. Combo por $8.00.",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/chicken-finger-food.jpg"
+    imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
     id: 87,
@@ -877,7 +877,7 @@ export const platillosMenu = [
     descripcion: "Quesadilla con pollo, tocino y salsa BBQ.",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/chicken-finger-food.jpg"
+    imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
     id: 88,
@@ -887,7 +887,7 @@ export const platillosMenu = [
     descripcion: "Quesadilla de carne de res.",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/chicken-finger-food.jpg"
+    imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
     id: 89,
@@ -897,7 +897,7 @@ export const platillosMenu = [
     descripcion: "Quesadilla de pollo.",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/chicken-finger-food.jpg"
+    imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
     id: 90,
@@ -907,7 +907,7 @@ export const platillosMenu = [
     descripcion: "Quesadilla clásica de queso.",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/chicken-finger-food.jpg"
+    imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
     id: 91,
@@ -1017,7 +1017,7 @@ export const platillosMenu = [
     descripcion: "Bebida caliente tamaño 12 oz (16 oz disponible por $4.75).",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/coffee-shakes.jpg"
+    imagen: "/fotos/coffe-shakes.jpg"
   },
   {
     id: 102,
@@ -1027,7 +1027,7 @@ export const platillosMenu = [
     descripcion: "Bebida caliente con caramelo tamaño 12 oz (16 oz disponible por $4.75).",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/coffee-shakes.jpg"
+    imagen: "/fotos/coffe-shakes.jpg"
   },
   {
     id: 103,
@@ -1037,7 +1037,7 @@ export const platillosMenu = [
     descripcion: "Café americano caliente tamaño 12 oz (16 oz disponible por $3.00).",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/coffee-shakes.jpg"
+    imagen: "/fotos/coffe-shakes.jpg"
   },
   {
     id: 104,
@@ -1047,7 +1047,7 @@ export const platillosMenu = [
     descripcion: "Shot sencillo de espresso (extra shot disponible por $0.85).",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/coffee-shakes.jpg"
+    imagen: "/fotos/coffe-shakes.jpg"
   },
   {
     id: 105,
@@ -1057,7 +1057,7 @@ export const platillosMenu = [
     descripcion: "Bebida fría tamaño 16 oz (20 oz disponible por $5.00).",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/coffee-shakes.jpg"
+    imagen: "/fotos/coffe-shakes.jpg"
   },
   {
     id: 106,
@@ -1067,7 +1067,7 @@ export const platillosMenu = [
     descripcion: "Bebida fría con caramelo tamaño 16 oz (20 oz disponible por $5.00).",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/coffee-shakes.jpg"
+    imagen: "/fotos/coffe-shakes.jpg"
   },
   {
     id: 107,
@@ -1077,7 +1077,7 @@ export const platillosMenu = [
     descripcion: "Café licuado/frappé con chocolate blanco, chocolate oscuro o caramelo, tamaño 16 oz (20 oz por $5.50).",
     etiqueta: "Recomendado",
     disponible: true,
-    imagen: "/fotos/coffee-shakes.jpg"
+    imagen: "/fotos/coffe-shakes.jpg"
   },
   {
     id: 108,
@@ -1087,7 +1087,7 @@ export const platillosMenu = [
     descripcion: "Café americano frío tamaño 16 oz (20 oz disponible por $3.00).",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/coffee-shakes.jpg"
+    imagen: "/fotos/coffe-shakes.jpg"
   },
   {
     id: 109,
@@ -1097,7 +1097,7 @@ export const platillosMenu = [
     descripcion: "Chocolate caliente tamaño 16 oz (20 oz disponible por $4.00).",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/coffee-shakes.jpg"
+    imagen: "/fotos/coffe-shakes.jpg"
   },
   {
     id: 110,
@@ -1107,7 +1107,7 @@ export const platillosMenu = [
     descripcion: "Té caliente tamaño 16 oz (20 oz disponible por $1.50).",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/coffee-shakes.jpg"
+    imagen: "/fotos/coffe-shakes.jpg"
   },
   {
     id: 111,
@@ -1117,7 +1117,7 @@ export const platillosMenu = [
     descripcion: "Leche fría tamaño 16 oz (20 oz disponible por $3.00).",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/coffee-shakes.jpg"
+    imagen: "/fotos/coffe-shakes.jpg"
   },
   {
     id: 112,
@@ -1127,7 +1127,7 @@ export const platillosMenu = [
     descripcion: "Smoothie de fruta (mix berry, fresa, arándano, piña, plátano o mango), 16 oz (20 oz por $5.50; fruta extra +$0.50).",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/coffee-shakes.jpg"
+    imagen: "/fotos/coffe-shakes.jpg"
   },
   {
     id: 113,
@@ -1137,6 +1137,6 @@ export const platillosMenu = [
     descripcion: "Malteada de helado (mix berry, fresa, arándano, piña, plátano, mango, chocolate, vainilla, oreo o moca), 16 oz (20 oz por $5.50).",
     etiqueta: null,
     disponible: true,
-    imagen: "/fotos/coffee-shakes.jpg"
+    imagen: "/fotos/coffe-shakes.jpg"
   }
 ];
