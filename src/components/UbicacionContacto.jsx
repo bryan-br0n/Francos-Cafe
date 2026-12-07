@@ -11,7 +11,9 @@ export default function UbicacionContacto() {
   const horarioTexto = `${formatearHora(horario.abreHora)} – ${formatearHora(
     horario.cierraHora
   )}`;
-  const enlaceMapa = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+  const enlaceMapa =
+  googleMapsUrl ||
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
     `${nombre} ${direccion}`
   )}`;
 
