@@ -458,5 +458,335 @@ export const platillosMenu = [
     etiqueta: null,
     disponible: true,
     imagen: ""
+  },
+  {
+    id: 46,
+    nombre: "Philly Chicken Cheese",
+    categoria: "Sandwiches & Wraps",
+    precio: 9.00,
+    descripcion: "Sándwich estilo Philly con pollo y queso. Combo disponible por $13.00 (papas, ensalada chica o chips y bebida chica).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 47,
+    nombre: "Philly Beef Cheese",
+    categoria: "Sandwiches & Wraps",
+    precio: 9.00,
+    descripcion: "Sándwich estilo Philly con carne de res y queso. Combo disponible por $13.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 48,
+    nombre: "Grilled Cheese",
+    categoria: "Sandwiches & Wraps",
+    precio: 5.00,
+    descripcion: "Clásico sándwich de queso a la plancha. Combo disponible por $8.50.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 49,
+    nombre: "Ham and Cheese (Cold or Grilled)",
+    categoria: "Sandwiches & Wraps",
+    precio: 7.25,
+    descripcion: "Sándwich de jamón y queso preparado frío o a la plancha. Combo disponible por $12.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 50,
+    nombre: "Turkey and Cheese (Cold or Grilled)",
+    categoria: "Sandwiches & Wraps",
+    precio: 7.25,
+    descripcion: "Sándwich de pavo y queso preparado frío o a la plancha. Combo disponible por $12.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 51,
+    nombre: "BLT - Bacon Lettuce Tomato",
+    categoria: "Sandwiches & Wraps",
+    precio: 7.25,
+    descripcion: "Clásico BLT con tocino, lechuga y tomate. Combo disponible por $12.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 52,
+    nombre: "Turkey Bacon Melt",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.00,
+    descripcion: "Sándwich fundido de pavo con tocino. Combo disponible por $12.50.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 53,
+    nombre: "Tuna Sandwich (Cold, No Cheese)",
+    categoria: "Sandwiches & Wraps",
+    precio: 7.00,
+    descripcion: "Sándwich frío de atún sin queso. Combo disponible por $12.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 54,
+    nombre: "Tuna Melt with Cheese",
+    categoria: "Sandwiches & Wraps",
+    precio: 7.00,
+    descripcion: "Atún preparado al momento con queso en el pan de tu elección, grillado (más tax). Combo disponible por $11.50.",
+    etiqueta: "Destacado",
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 55,
+    nombre: "Ortega Chicken w/ Cheese Wrap (Grilled)",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.50,
+    descripcion: "Wrap de pollo a la plancha con chile Ortega y queso, con lechuga, tomate, pepinillo y cebolla. Combo por $12.50 (queso extra +$0.75).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 56,
+    nombre: "Chicken Bacon Wrap (Grilled)",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.00,
+    descripcion: "Wrap de pollo a la plancha con tocino, lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 57,
+    nombre: "Chicken Wrap (Grilled)",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.00,
+    descripcion: "Wrap de pollo a la plancha con lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 58,
+    nombre: "Crispy Chicken Bacon Ranch",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.00,
+    descripcion: "Wrap de pollo crujiente con tocino y aderezo ranch, lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 59,
+    nombre: "Crispy Chicken Wrap",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.00,
+    descripcion: "Wrap de pollo crujiente con lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 60,
+    nombre: "Philly Chicken w/ Cheese Wrap",
+    categoria: "Sandwiches & Wraps",
+    precio: 9.00,
+    descripcion: "Wrap estilo Philly con pollo y queso, lechuga, tomate, pepinillo y cebolla. Combo por $13.00 (queso extra +$0.75).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 61,
+    nombre: "Philly Beef w/ Cheese Wrap",
+    categoria: "Sandwiches & Wraps",
+    precio: 9.00,
+    descripcion: "Wrap estilo Philly con carne de res y queso, lechuga, tomate, pepinillo y cebolla. Combo por $13.00 (queso extra +$0.75).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 62,
+    nombre: "Turkey Wrap",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.00,
+    descripcion: "Wrap de pavo con lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 63,
+    nombre: "Ham Wrap",
+    categoria: "Sandwiches & Wraps",
+    precio: 7.50,
+    descripcion: "Wrap de jamón con lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 64,
+    nombre: "Tuna Wrap",
+    categoria: "Sandwiches & Wraps",
+    precio: 7.50,
+    descripcion: "Wrap de atún con lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 65,
+    nombre: "Avocado Wrap w/ Veggie",
+    categoria: "Sandwiches & Wraps",
+    precio: 7.50,
+    descripcion: "Wrap de aguacate con vegetales, lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 66,
+    nombre: "Buffalo Chicken Tenders Wrap",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.50,
+    descripcion: "Wrap de tenders de pollo estilo búfalo con lechuga, tomate, pepinillo y cebolla. Combo por $12.50 (queso extra +$0.75).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 67,
+    nombre: "Crispy Chicken Sandwich",
+    categoria: "Sandwiches & Wraps",
+    precio: 7.00,
+    descripcion: "Sándwich de pollo crujiente con lechuga, tomate, pepinillo y cebolla. Combo disponible por $11.50.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 68,
+    nombre: "Grilled Chicken Sandwich",
+    categoria: "Sandwiches & Wraps",
+    precio: 7.00,
+    descripcion: "Sándwich de pollo a la plancha con lechuga, tomate, pepinillo y cebolla. Combo disponible por $11.50.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 69,
+    nombre: "Grilled Chicken w/ Bacon Cheese Sandwich",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.00,
+    descripcion: "Sándwich de pollo a la plancha con tocino, queso, lechuga, tomate, pepinillo y cebolla. Combo disponible por $13.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 70,
+    nombre: "Grilled Chicken Bacon Ranch Sandwich",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.50,
+    descripcion: "Sándwich de pollo a la plancha con tocino y ranch, lechuga, tomate, pepinillo y cebolla. Combo disponible por $12.50.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 71,
+    nombre: "Crispy Chicken Bacon Ranch Sandwich",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.50,
+    descripcion: "Sándwich de pollo crujiente con tocino y ranch, lechuga, tomate, pepinillo y cebolla. Combo disponible por $12.50.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 72,
+    nombre: "Ortega Grilled Chicken w/ Cheese Sandwich",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.50,
+    descripcion: "Sándwich de pollo a la plancha con chile Ortega y queso, lechuga, tomate, pepinillo y cebolla. Combo disponible por $13.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 73,
+    nombre: "Teriyaki Chicken (Grilled w/ Cheese)",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.00,
+    descripcion: "Sándwich de pollo teriyaki a la plancha con queso, lechuga, tomate, pepinillo y cebolla. Combo disponible por $13.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 74,
+    nombre: "Malibu Chicken Crispy (Grilled) w/ Ham & Cheese",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.50,
+    descripcion: "Estilo Malibu con pollo, jamón y queso, lechuga, tomate, pepinillo y cebolla. Combo disponible por $13.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 75,
+    nombre: "Santa Fe Grilled Chicken Sandwich",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.50,
+    descripcion: "Pollo a la plancha cubierto con tocino, salsa BBQ y queso suizo, con lechuga, tomate, pepinillo y cebolla. Combo por $13.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 76,
+    nombre: "Grilled Chicken Bacon Cheese Sandwich (Alt)",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.50,
+    descripcion: "Pollo a la plancha con tocino y queso, lechuga, tomate, pepinillo y cebolla. Combo disponible por $13.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 77,
+    nombre: "Mushroom Grilled Chicken & Cheese Sandwich",
+    categoria: "Sandwiches & Wraps",
+    precio: 8.50,
+    descripcion: "Pollo a la plancha con champiñones y queso, lechuga, tomate, pepinillo y cebolla. Combo disponible por $13.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 78,
+    nombre: "Chicken Cordon Bleu (Grilled) Sandwich",
+    categoria: "Sandwiches & Wraps",
+    precio: 9.00,
+    descripcion: "Sándwich de pollo estilo Cordon Bleu a la plancha con lechuga, tomate, pepinillo y cebolla. Combo disponible por $13.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
   }
 ];
