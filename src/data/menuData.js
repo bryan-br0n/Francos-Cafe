@@ -1008,5 +1008,135 @@ export const platillosMenu = [
     etiqueta: null,
     disponible: true,
     imagen: ""
+  },
+  {
+    id: 101,
+    nombre: "Café Mocha or Latte (Hot)",
+    categoria: "Coffee & Shakes",
+    precio: 4.00,
+    descripcion: "Bebida caliente tamaño 12 oz (16 oz disponible por $4.75).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 102,
+    nombre: "Caramel Macchiato (Hot)",
+    categoria: "Coffee & Shakes",
+    precio: 4.00,
+    descripcion: "Bebida caliente con caramelo tamaño 12 oz (16 oz disponible por $4.75).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 103,
+    nombre: "Café Americano (Hot)",
+    categoria: "Coffee & Shakes",
+    precio: 2.75,
+    descripcion: "Café americano caliente tamaño 12 oz (16 oz disponible por $3.00).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 104,
+    nombre: "Single Shot Espresso",
+    categoria: "Coffee & Shakes",
+    precio: 1.75,
+    descripcion: "Shot sencillo de espresso (extra shot disponible por $0.85).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 105,
+    nombre: "Café Mocha or Latte (Iced)",
+    categoria: "Coffee & Shakes",
+    precio: 4.25,
+    descripcion: "Bebida fría tamaño 16 oz (20 oz disponible por $5.00).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 106,
+    nombre: "Caramel Macchiato (Iced)",
+    categoria: "Coffee & Shakes",
+    precio: 4.25,
+    descripcion: "Bebida fría con caramelo tamaño 16 oz (20 oz disponible por $5.00).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 107,
+    nombre: "Blended Coffee",
+    categoria: "Coffee & Shakes",
+    precio: 4.50,
+    descripcion: "Café licuado/frappé con chocolate blanco, chocolate oscuro o caramelo, tamaño 16 oz (20 oz por $5.50).",
+    etiqueta: "Recomendado",
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 108,
+    nombre: "Café Americano (Iced)",
+    categoria: "Coffee & Shakes",
+    precio: 2.75,
+    descripcion: "Café americano frío tamaño 16 oz (20 oz disponible por $3.00).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 109,
+    nombre: "Hot Chocolate",
+    categoria: "Coffee & Shakes",
+    precio: 3.00,
+    descripcion: "Chocolate caliente tamaño 16 oz (20 oz disponible por $4.00).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 110,
+    nombre: "Hot Tea",
+    categoria: "Coffee & Shakes",
+    precio: 1.25,
+    descripcion: "Té caliente tamaño 16 oz (20 oz disponible por $1.50).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 111,
+    nombre: "Iced Cold Milk",
+    categoria: "Coffee & Shakes",
+    precio: 2.50,
+    descripcion: "Leche fría tamaño 16 oz (20 oz disponible por $3.00).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 112,
+    nombre: "Fruit Smoothie Ice",
+    categoria: "Coffee & Shakes",
+    precio: 4.00,
+    descripcion: "Smoothie de fruta (mix berry, fresa, arándano, piña, plátano o mango), 16 oz (20 oz por $5.50; fruta extra +$0.50).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 113,
+    nombre: "Milkshakes Ice Cream",
+    categoria: "Coffee & Shakes",
+    precio: 4.50,
+    descripcion: "Malteada de helado (mix berry, fresa, arándano, piña, plátano, mango, chocolate, vainilla, oreo o moca), 16 oz (20 oz por $5.50).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
   }
 ];
