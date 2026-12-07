@@ -788,5 +788,225 @@ export const platillosMenu = [
     etiqueta: null,
     disponible: true,
     imagen: ""
+  },
+  {
+    id: 79,
+    nombre: "6 Taquitos Beef",
+    categoria: "Chicken & Finger Food",
+    precio: 6.00,
+    descripcion: "Seis taquitos de res. Combo por $10.00 (papas, ensalada chica o chips y bebida chica).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 80,
+    nombre: "5 Taquitos Chicken",
+    categoria: "Chicken & Finger Food",
+    precio: 6.00,
+    descripcion: "Cinco taquitos de pollo. Combo por $10.00 (papas, ensalada chica o chips y bebida chica).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 81,
+    nombre: "Shrimp and Fry Basket",
+    categoria: "Chicken & Finger Food",
+    precio: 11.00,
+    descripcion: "Canasta de camarones acompañada de papas fritas.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 82,
+    nombre: "Only Shrimp",
+    categoria: "Chicken & Finger Food",
+    precio: 7.00,
+    descripcion: "Porción individual de camarones.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 83,
+    nombre: "3 Piece Chicken Tenders",
+    categoria: "Chicken & Finger Food",
+    precio: 6.00,
+    descripcion: "Tres piezas de chicken tenders. Combo por $10.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 84,
+    nombre: "6 Piece Chicken Tenders",
+    categoria: "Chicken & Finger Food",
+    precio: 8.00,
+    descripcion: "Seis piezas de chicken tenders. Combo por $12.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 85,
+    nombre: "6 Jalapeno Poppers",
+    categoria: "Chicken & Finger Food",
+    precio: 5.50,
+    descripcion: "Seis jalapeño poppers. Combo por $8.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 86,
+    nombre: "6 Mozzarella Sticks",
+    categoria: "Chicken & Finger Food",
+    precio: 5.50,
+    descripcion: "Seis bastones de queso mozzarella empanizados. Combo por $8.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 87,
+    nombre: "Chicken Bacon / BBQ Quesadilla",
+    categoria: "Chicken & Finger Food",
+    precio: 9.50,
+    descripcion: "Quesadilla con pollo, tocino y salsa BBQ.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 88,
+    nombre: "Quesadilla Beef",
+    categoria: "Chicken & Finger Food",
+    precio: 8.50,
+    descripcion: "Quesadilla de carne de res.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 89,
+    nombre: "Quesadilla Chicken",
+    categoria: "Chicken & Finger Food",
+    precio: 8.50,
+    descripcion: "Quesadilla de pollo.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 90,
+    nombre: "Quesadilla Cheese",
+    categoria: "Chicken & Finger Food",
+    precio: 5.00,
+    descripcion: "Quesadilla clásica de queso.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 91,
+    nombre: "Grilled Chicken Salad",
+    categoria: "Salads & Sides",
+    precio: 8.50,
+    descripcion: "Ensalada con pollo a la plancha, cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 92,
+    nombre: "Crispy Chicken Salad",
+    categoria: "Salads & Sides",
+    precio: 8.50,
+    descripcion: "Ensalada con pollo crujiente, cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 93,
+    nombre: "Ham Salad",
+    categoria: "Salads & Sides",
+    precio: 8.50,
+    descripcion: "Ensalada de jamón con cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 94,
+    nombre: "Turkey Salad",
+    categoria: "Salads & Sides",
+    precio: 8.50,
+    descripcion: "Ensalada de pavo con cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 95,
+    nombre: "Tuna Salad",
+    categoria: "Salads & Sides",
+    precio: 8.50,
+    descripcion: "Ensalada de atún con cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 96,
+    nombre: "Cobb Salad",
+    categoria: "Salads & Sides",
+    precio: 8.50,
+    descripcion: "Ensalada Cobb con cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
+    etiqueta: "Recomendado",
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 97,
+    nombre: "Teriyaki Chicken Salad",
+    categoria: "Salads & Sides",
+    precio: 8.50,
+    descripcion: "Ensalada con pollo teriyaki, cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 98,
+    nombre: "Buffalo Chicken Salad",
+    categoria: "Salads & Sides",
+    precio: 8.50,
+    descripcion: "Ensalada con pollo estilo búfalo, cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 99,
+    nombre: "Large Veggie Salad",
+    categoria: "Salads & Sides",
+    precio: 6.00,
+    descripcion: "Ensalada de vegetales tamaño grande con cebolla, tomate y queso cheddar rallado.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 100,
+    nombre: "Small Veggie Salad",
+    categoria: "Salads & Sides",
+    precio: 3.00,
+    descripcion: "Ensalada de vegetales tamaño chico con cebolla, tomate y queso cheddar rallado.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
   }
 ];
