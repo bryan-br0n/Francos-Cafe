@@ -258,5 +258,205 @@ export const platillosMenu = [
     etiqueta: null,
     disponible: true,
     imagen: ""
+  },
+  {
+    id: 26,
+    nombre: "Hamburger",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 7.00,
+    descripcion: "Carne de res 1/3 lb con lechuga, tomate, pepinillos y cebolla. Combo disponible por $11.50 (papas, ensalada o chips y bebida chica).",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 27,
+    nombre: "Cheese Burger",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 8.00,
+    descripcion: "Hamburguesa de 1/3 lb con queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $12.50.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 28,
+    nombre: "Bacon Cheese Burger",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 8.50,
+    descripcion: "Carne de res 1/3 lb con tocino, queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.00.",
+    etiqueta: "Recomendado",
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 29,
+    nombre: "Double Cheese Burger",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 9.50,
+    descripcion: "Doble porción con queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.50.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 30,
+    nombre: "Western Cheese Burger",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 8.50,
+    descripcion: "Hamburguesa estilo Western con queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 31,
+    nombre: "Jalapeno Cheese Burger",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 8.50,
+    descripcion: "Hamburguesa con jalapeño, queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 32,
+    nombre: "Mushroom Cheese Burger",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 8.50,
+    descripcion: "Hamburguesa con champiñones, queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 33,
+    nombre: "Ortega Green Chili Cheese Burger",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 8.50,
+    descripcion: "Hamburguesa con chile verde Ortega, queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 34,
+    nombre: "Avocado Cheese Burger",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 8.50,
+    descripcion: "Hamburguesa con aguacate, queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 35,
+    nombre: "Patty Melt",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 8.50,
+    descripcion: "Clásico patty melt con queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 36,
+    nombre: "Hot Dog",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 5.00,
+    descripcion: "Hot dog clásico de la casa. Combo disponible por $9.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 37,
+    nombre: "Hot Link",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 5.00,
+    descripcion: "Salchicha especiada estilo hot link. Combo disponible por $9.00.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 38,
+    nombre: "Cheddar Cheese Dog",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 5.75,
+    descripcion: "Hot dog cubierto con queso cheddar. Combo disponible por $9.50.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 39,
+    nombre: "Small French Fries",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 3.50,
+    descripcion: "Porción chica de papas fritas doradas.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 40,
+    nombre: "Large French Fries",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 4.00,
+    descripcion: "Porción grande de papas fritas doradas.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 41,
+    nombre: "Bacon Cheese Fries",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 6.50,
+    descripcion: "Papas fritas cubiertas con queso y tocino.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 42,
+    nombre: "Garlic Fries",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 4.50,
+    descripcion: "Papas fritas sazonadas con ajo.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 43,
+    nombre: "Curley Fries",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 4.50,
+    descripcion: "Papas rizadas sazonadas y crujientes.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 44,
+    nombre: "Cheddar Cheese Fries",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 5.50,
+    descripcion: "Papas fritas con queso cheddar fundido.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
+  },
+  {
+    id: 45,
+    nombre: "Onion Rings",
+    categoria: "Hamburgers & Hot Dogs",
+    precio: 4.50,
+    descripcion: "Aros de cebolla empanizados y dorados al momento.",
+    etiqueta: null,
+    disponible: true,
+    imagen: ""
   }
 ];
