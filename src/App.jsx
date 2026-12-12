@@ -14,7 +14,7 @@ export default function App() {
     if (!platillo.disponible) return false;
 
     const coincideCategoria =
-      categoriaActiva === "Mas populares"
+      categoriaActiva === "Mas Populares"
         ? Boolean(platillo.popular)
         : platillo.categoria === categoriaActiva;
 
@@ -85,7 +85,7 @@ export default function App() {
             <button
               type="button"
               onClick={() => {
-                setCategoriaActiva("Todos");
+                setCategoriaActiva("Mas Populares");
                 setBusqueda("");
               }}
               className="mt-4 text-sm font-semibold text-amber-800 hover:underline cursor-pointer"

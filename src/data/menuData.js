@@ -434,7 +434,7 @@ export const platillosMenu = [
     precio: 3.50,
     descripcion: "Porción chica de papas fritas doradas.",
     etiqueta: null,
-    popular: false,
+    popular: true,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
