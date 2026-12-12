@@ -14,7 +14,7 @@ export default function App() {
     if (!platillo.disponible) return false;
 
     const coincideCategoria =
-      categoriaActiva === "Más populares"
+      categoriaActiva === "Mas populares"
         ? Boolean(platillo.popular)
         : platillo.categoria === categoriaActiva;
 
