@@ -16,7 +16,7 @@ export const platillosMenu = [
     precio: 9.50,
     descripcion: "Huevo, papas, queso y carne a elegir (jamón, tocino, salchicha, hot link, chorizo o pollo). Extra aguacate +$1.00.",
     etiqueta: "All Day",
-    popular: true,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -27,7 +27,7 @@ export const platillosMenu = [
     precio: 9.50,
     descripcion: "Preparado con pimiento morrón, cebolla, papas, tomate y queso.",
     etiqueta: "All Day",
-    popular: true,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -38,7 +38,7 @@ export const platillosMenu = [
     precio: 11.00,
     descripcion: "Incluye 2 huevos al gusto y 2 piezas de tocino o salchicha. Salchicha extra +$0.30.",
     etiqueta: null,
-    popular: false,
+    popular: true,
     disponible: true,
     imagen: "/fotos/2-eggs-2-pancakes.jpeg"
   },
@@ -49,7 +49,7 @@ export const platillosMenu = [
     precio: 11.00,
     descripcion: "Acompañado de hash browns y pan tostado; elige entre tocino o salchicha.",
     etiqueta: null,
-    popular: false,
+    popular: true,
     disponible: true,
     imagen: "/fotos/2-eggs-any-style.jpeg"
   },
@@ -93,7 +93,7 @@ export const platillosMenu = [
     precio: 12.00,
     descripcion: "Omelette estilo Denver servido con hash browns y pan tostado.",
     etiqueta: "Recomendado",
-    popular: true,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -104,7 +104,7 @@ export const platillosMenu = [
     precio: 12.00,
     descripcion: "Omelette con tocino y queso servido con hash browns y pan tostado.",
     etiqueta: null,
-    popular: true,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -115,7 +115,7 @@ export const platillosMenu = [
     precio: 12.00,
     descripcion: "Omelette con salchicha y queso servido con hash browns y pan tostado.",
     etiqueta: null,
-    popular: true,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -126,7 +126,7 @@ export const platillosMenu = [
     precio: 12.00,
     descripcion: "Omelette de vegetales y queso servido con hash browns y pan tostado.",
     etiqueta: null,
-    popular: true,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -192,7 +192,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Papas estilo casero, huevo, queso y carne a elegir (jamón, tocino, salchicha, chorizo, hot link o veggie).",
     etiqueta: "Especial",
-    popular: true,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -203,7 +203,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Huevo, queso o veggie con carne a elegir (jamón, tocino, salchicha, chorizo, hot link o pollo).",
     etiqueta: "Especial",
-    popular: true,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -214,7 +214,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Huevo y queso en pan muffin inglés con carne a elegir (jamón, tocino, salchicha, chorizo o hot link).",
     etiqueta: "Especial",
-    popular: true,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -225,7 +225,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Pan francés servido con miel/jarabe.",
     etiqueta: "Especial",
-    popular: true,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -247,7 +247,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Huevo, queso o veggie en bagel con carne a elegir (jamón, tocino, salchicha, chorizo o hot link).",
     etiqueta: "Especial",
-    popular: true,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -258,9 +258,9 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Huevo y queso entre pancakes con carne a elegir (jamón, tocino, salchicha, chorizo o hot link).",
     etiqueta: "Especial",
-    popular: true,
+    popular: false,
     disponible: true,
-    imagen: "/fotos/category-breakfast.jpg  "
+    imagen: "/fotos/category-breakfast.jpg"
   },
   {
     id: 24,
@@ -434,7 +434,7 @@ export const platillosMenu = [
     precio: 3.50,
     descripcion: "Porción chica de papas fritas doradas.",
     etiqueta: null,
-    popular: true,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -456,7 +456,7 @@ export const platillosMenu = [
     precio: 6.50,
     descripcion: "Papas fritas cubiertas con queso y tocino.",
     etiqueta: null,
-    popular: true,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
