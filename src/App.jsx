@@ -6,25 +6,26 @@ import PiePagina from "./components/PiePagina";
 import { categoriasMenu, platillosMenu } from "./data/menuData";
 
 export default function App() {
-  const [categoriaActiva, setCategoriaActiva] = useState("Todos");
+  const [categoriaActiva, setCategoriaActiva] = useState("Mas Populares");
   const [busqueda, setBusqueda] = useState("");
 
   const platillosFiltrados = useMemo(() => {
-    return platillosMenu.filter((platillo) => {
-      if (!platillo.disponible) return false;
+  return platillosMenu.filter((platillo) => {
+    if (!platillo.disponible) return false;
 
-      const coincideCategoria =
-        categoriaActiva === "Todos" || platillo.categoria === categoriaActiva;
+    const coincideCategoria =
+      categoriaActiva === "Más populares"
+        ? Boolean(platillo.popular)
+        : platillo.categoria === categoriaActiva;
 
-      const texto = busqueda.trim().toLowerCase();
-      const coincideBusqueda =
-        texto === "" ||
-        platillo.nombre.toLowerCase().includes(texto) ||
-        platillo.descripcion.toLowerCase().includes(texto);
+    const coincideBusqueda =
+      !busqueda.trim() ||
+      platillo.nombre.toLowerCase().includes(busqueda.toLowerCase()) ||
+      platillo.descripcion.toLowerCase().includes(busqueda.toLowerCase());
 
-      return coincideCategoria && coincideBusqueda;
-    });
-  }, [categoriaActiva, busqueda]);
+    return coincideCategoria && coincideBusqueda;
+  });
+}, [categoriaActiva, busqueda]);
 
   return (
     <div className="min-h-screen bg-stone-50 text-stone-900 flex flex-col">

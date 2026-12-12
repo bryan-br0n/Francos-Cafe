@@ -1,5 +1,5 @@
 export const categoriasMenu = [
-  "Todos",
+  "Mas Populares",
   "Breakfast & Omelets",
   "Hamburgers & Hot Dogs",
   "Sandwiches & Wraps",
@@ -16,6 +16,7 @@ export const platillosMenu = [
     precio: 9.50,
     descripcion: "Huevo, papas, queso y carne a elegir (jamón, tocino, salchicha, hot link, chorizo o pollo). Extra aguacate +$1.00.",
     etiqueta: "All Day",
+    popular: true,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -26,6 +27,7 @@ export const platillosMenu = [
     precio: 9.50,
     descripcion: "Preparado con pimiento morrón, cebolla, papas, tomate y queso.",
     etiqueta: "All Day",
+    popular: true,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -36,6 +38,7 @@ export const platillosMenu = [
     precio: 11.00,
     descripcion: "Incluye 2 huevos al gusto y 2 piezas de tocino o salchicha. Salchicha extra +$0.30.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -46,6 +49,7 @@ export const platillosMenu = [
     precio: 11.00,
     descripcion: "Acompañado de hash browns y pan tostado; elige entre tocino o salchicha.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -56,6 +60,7 @@ export const platillosMenu = [
     precio: 11.00,
     descripcion: "Pan francés acompañado de 2 huevos al gusto y tocino o salchicha.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -66,6 +71,7 @@ export const platillosMenu = [
     precio: 1.60,
     descripcion: "Huevos duros ideales para acompañar ensaladas o llevar (más tax).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -76,6 +82,7 @@ export const platillosMenu = [
     precio: 12.00,
     descripcion: "Omelette de jamón y queso servido con hash browns y pan tostado.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -86,6 +93,7 @@ export const platillosMenu = [
     precio: 12.00,
     descripcion: "Omelette estilo Denver servido con hash browns y pan tostado.",
     etiqueta: "Recomendado",
+    popular: true,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -96,6 +104,7 @@ export const platillosMenu = [
     precio: 12.00,
     descripcion: "Omelette con tocino y queso servido con hash browns y pan tostado.",
     etiqueta: null,
+    popular: true,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -106,6 +115,7 @@ export const platillosMenu = [
     precio: 12.00,
     descripcion: "Omelette con salchicha y queso servido con hash browns y pan tostado.",
     etiqueta: null,
+    popular: true,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -116,6 +126,7 @@ export const platillosMenu = [
     precio: 12.00,
     descripcion: "Omelette de vegetales y queso servido con hash browns y pan tostado.",
     etiqueta: null,
+    popular: true,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -126,6 +137,7 @@ export const platillosMenu = [
     precio: 8.00,
     descripcion: "Omelette al estilo de tu preferencia sin acompañamientos.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -136,6 +148,7 @@ export const platillosMenu = [
     precio: 8.00,
     descripcion: "Sándwich de desayuno a la plancha con jamón, huevo y queso.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -146,6 +159,7 @@ export const platillosMenu = [
     precio: 8.00,
     descripcion: "Sándwich de desayuno a la plancha con salchicha, huevo y queso.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -156,6 +170,7 @@ export const platillosMenu = [
     precio: 8.00,
     descripcion: "Sándwich de desayuno a la plancha con tocino, huevo y queso.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -166,6 +181,7 @@ export const platillosMenu = [
     precio: 7.00,
     descripcion: "Sándwich de desayuno a la plancha con huevo y queso.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -176,6 +192,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Papas estilo casero, huevo, queso y carne a elegir (jamón, tocino, salchicha, chorizo, hot link o veggie).",
     etiqueta: "Especial",
+    popular: true,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -186,6 +203,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Huevo, queso o veggie con carne a elegir (jamón, tocino, salchicha, chorizo, hot link o pollo).",
     etiqueta: "Especial",
+    popular: true,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -196,6 +214,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Huevo y queso en pan muffin inglés con carne a elegir (jamón, tocino, salchicha, chorizo o hot link).",
     etiqueta: "Especial",
+    popular: true,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -206,6 +225,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Pan francés servido con miel/jarabe.",
     etiqueta: "Especial",
+    popular: true,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -216,6 +236,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Dos hotcakes/pancakes servidos con miel/jarabe.",
     etiqueta: "Especial",
+    popular: true,
     disponible: true,
     imagen: "/fotos/two-pancakes.jpeg"
   },
@@ -226,6 +247,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Huevo, queso o veggie en bagel con carne a elegir (jamón, tocino, salchicha, chorizo o hot link).",
     etiqueta: "Especial",
+    popular: true,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -236,6 +258,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Huevo y queso entre pancakes con carne a elegir (jamón, tocino, salchicha, chorizo o hot link).",
     etiqueta: "Especial",
+    popular: true,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg  "
   },
@@ -246,6 +269,7 @@ export const platillosMenu = [
     precio: 9.50,
     descripcion: "Burrito grande con papas, huevo, queso y tu elección de jamón, tocino, salchicha o hot link.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -256,6 +280,7 @@ export const platillosMenu = [
     precio: 9.50,
     descripcion: "Burrito grande con papas, huevo, queso y tu elección de veggie, chili verde de cerdo, pollo o chorizo.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/category-breakfast.jpg"
   },
@@ -266,6 +291,7 @@ export const platillosMenu = [
     precio: 7.00,
     descripcion: "Carne de res 1/3 lb con lechuga, tomate, pepinillos y cebolla. Combo disponible por $11.50 (papas, ensalada o chips y bebida chica).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -276,6 +302,7 @@ export const platillosMenu = [
     precio: 8.00,
     descripcion: "Hamburguesa de 1/3 lb con queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $12.50.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -286,6 +313,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Carne de res 1/3 lb con tocino, queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.00.",
     etiqueta: "Recomendado",
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -296,6 +324,7 @@ export const platillosMenu = [
     precio: 9.50,
     descripcion: "Doble porción con queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.50.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -306,6 +335,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Hamburguesa estilo Western con queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -316,6 +346,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Hamburguesa con jalapeño, queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -326,6 +357,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Hamburguesa con champiñones, queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -336,6 +368,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Hamburguesa con chile verde Ortega, queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -346,6 +379,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Hamburguesa con aguacate, queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -356,6 +390,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Clásico patty melt con queso, lechuga, tomate, pepinillos y cebolla. Combo disponible por $13.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -366,6 +401,7 @@ export const platillosMenu = [
     precio: 5.00,
     descripcion: "Hot dog clásico de la casa. Combo disponible por $9.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -376,6 +412,7 @@ export const platillosMenu = [
     precio: 5.00,
     descripcion: "Salchicha especiada estilo hot link. Combo disponible por $9.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -386,6 +423,7 @@ export const platillosMenu = [
     precio: 5.75,
     descripcion: "Hot dog cubierto con queso cheddar. Combo disponible por $9.50.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -396,6 +434,7 @@ export const platillosMenu = [
     precio: 3.50,
     descripcion: "Porción chica de papas fritas doradas.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -406,6 +445,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Porción grande de papas fritas doradas.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -416,6 +456,7 @@ export const platillosMenu = [
     precio: 6.50,
     descripcion: "Papas fritas cubiertas con queso y tocino.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -426,6 +467,7 @@ export const platillosMenu = [
     precio: 4.50,
     descripcion: "Papas fritas sazonadas con ajo.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -436,6 +478,7 @@ export const platillosMenu = [
     precio: 4.50,
     descripcion: "Papas rizadas sazonadas y crujientes.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -446,6 +489,7 @@ export const platillosMenu = [
     precio: 5.50,
     descripcion: "Papas fritas con queso cheddar fundido.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -456,6 +500,7 @@ export const platillosMenu = [
     precio: 4.50,
     descripcion: "Aros de cebolla empanizados y dorados al momento.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
@@ -466,6 +511,7 @@ export const platillosMenu = [
     precio: 9.00,
     descripcion: "Sándwich estilo Philly con pollo y queso. Combo disponible por $13.00 (papas, ensalada chica o chips y bebida chica).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -476,6 +522,7 @@ export const platillosMenu = [
     precio: 9.00,
     descripcion: "Sándwich estilo Philly con carne de res y queso. Combo disponible por $13.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -486,6 +533,7 @@ export const platillosMenu = [
     precio: 5.00,
     descripcion: "Clásico sándwich de queso a la plancha. Combo disponible por $8.50.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -496,6 +544,7 @@ export const platillosMenu = [
     precio: 7.25,
     descripcion: "Sándwich de jamón y queso preparado frío o a la plancha. Combo disponible por $12.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -506,6 +555,7 @@ export const platillosMenu = [
     precio: 7.25,
     descripcion: "Sándwich de pavo y queso preparado frío o a la plancha. Combo disponible por $12.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -516,6 +566,7 @@ export const platillosMenu = [
     precio: 7.25,
     descripcion: "Clásico BLT con tocino, lechuga y tomate. Combo disponible por $12.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -526,6 +577,7 @@ export const platillosMenu = [
     precio: 8.00,
     descripcion: "Sándwich fundido de pavo con tocino. Combo disponible por $12.50.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -536,6 +588,7 @@ export const platillosMenu = [
     precio: 7.00,
     descripcion: "Sándwich frío de atún sin queso. Combo disponible por $12.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -546,6 +599,7 @@ export const platillosMenu = [
     precio: 7.00,
     descripcion: "Atún preparado al momento con queso en el pan de tu elección, grillado (más tax). Combo disponible por $11.50.",
     etiqueta: "Destacado",
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -556,6 +610,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Wrap de pollo a la plancha con chile Ortega y queso, con lechuga, tomate, pepinillo y cebolla. Combo por $12.50 (queso extra +$0.75).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -566,6 +621,7 @@ export const platillosMenu = [
     precio: 8.00,
     descripcion: "Wrap de pollo a la plancha con tocino, lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -576,6 +632,7 @@ export const platillosMenu = [
     precio: 8.00,
     descripcion: "Wrap de pollo a la plancha con lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -586,6 +643,7 @@ export const platillosMenu = [
     precio: 8.00,
     descripcion: "Wrap de pollo crujiente con tocino y aderezo ranch, lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -596,6 +654,7 @@ export const platillosMenu = [
     precio: 8.00,
     descripcion: "Wrap de pollo crujiente con lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -606,6 +665,7 @@ export const platillosMenu = [
     precio: 9.00,
     descripcion: "Wrap estilo Philly con pollo y queso, lechuga, tomate, pepinillo y cebolla. Combo por $13.00 (queso extra +$0.75).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -616,6 +676,7 @@ export const platillosMenu = [
     precio: 9.00,
     descripcion: "Wrap estilo Philly con carne de res y queso, lechuga, tomate, pepinillo y cebolla. Combo por $13.00 (queso extra +$0.75).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -626,6 +687,7 @@ export const platillosMenu = [
     precio: 8.00,
     descripcion: "Wrap de pavo con lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -636,6 +698,7 @@ export const platillosMenu = [
     precio: 7.50,
     descripcion: "Wrap de jamón con lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -646,6 +709,7 @@ export const platillosMenu = [
     precio: 7.50,
     descripcion: "Wrap de atún con lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -656,6 +720,7 @@ export const platillosMenu = [
     precio: 7.50,
     descripcion: "Wrap de aguacate con vegetales, lechuga, tomate, pepinillo y cebolla. Combo por $12.00 (queso extra +$0.75).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -666,6 +731,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Wrap de tenders de pollo estilo búfalo con lechuga, tomate, pepinillo y cebolla. Combo por $12.50 (queso extra +$0.75).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -676,6 +742,7 @@ export const platillosMenu = [
     precio: 7.00,
     descripcion: "Sándwich de pollo crujiente con lechuga, tomate, pepinillo y cebolla. Combo disponible por $11.50.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -686,6 +753,7 @@ export const platillosMenu = [
     precio: 7.00,
     descripcion: "Sándwich de pollo a la plancha con lechuga, tomate, pepinillo y cebolla. Combo disponible por $11.50.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -696,6 +764,7 @@ export const platillosMenu = [
     precio: 8.00,
     descripcion: "Sándwich de pollo a la plancha con tocino, queso, lechuga, tomate, pepinillo y cebolla. Combo disponible por $13.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -706,6 +775,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Sándwich de pollo a la plancha con tocino y ranch, lechuga, tomate, pepinillo y cebolla. Combo disponible por $12.50.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -716,6 +786,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Sándwich de pollo crujiente con tocino y ranch, lechuga, tomate, pepinillo y cebolla. Combo disponible por $12.50.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -726,6 +797,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Sándwich de pollo a la plancha con chile Ortega y queso, lechuga, tomate, pepinillo y cebolla. Combo disponible por $13.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -736,6 +808,7 @@ export const platillosMenu = [
     precio: 8.00,
     descripcion: "Sándwich de pollo teriyaki a la plancha con queso, lechuga, tomate, pepinillo y cebolla. Combo disponible por $13.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -746,6 +819,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Estilo Malibu con pollo, jamón y queso, lechuga, tomate, pepinillo y cebolla. Combo disponible por $13.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -756,6 +830,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Pollo a la plancha cubierto con tocino, salsa BBQ y queso suizo, con lechuga, tomate, pepinillo y cebolla. Combo por $13.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -766,6 +841,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Pollo a la plancha con tocino y queso, lechuga, tomate, pepinillo y cebolla. Combo disponible por $13.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -776,6 +852,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Pollo a la plancha con champiñones y queso, lechuga, tomate, pepinillo y cebolla. Combo disponible por $13.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -786,6 +863,7 @@ export const platillosMenu = [
     precio: 9.00,
     descripcion: "Sándwich de pollo estilo Cordon Bleu a la plancha con lechuga, tomate, pepinillo y cebolla. Combo disponible por $13.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/sandwiches-wraps.jpg"
   },
@@ -796,6 +874,7 @@ export const platillosMenu = [
     precio: 6.00,
     descripcion: "Seis taquitos de res. Combo por $10.00 (papas, ensalada chica o chips y bebida chica).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/chiken-finger-food.jpg"
   },
@@ -806,6 +885,7 @@ export const platillosMenu = [
     precio: 6.00,
     descripcion: "Cinco taquitos de pollo. Combo por $10.00 (papas, ensalada chica o chips y bebida chica).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/chiken-finger-food.jpg"
   },
@@ -816,6 +896,7 @@ export const platillosMenu = [
     precio: 11.00,
     descripcion: "Canasta de camarones acompañada de papas fritas.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/chiken-finger-food.jpg"
   },
@@ -826,6 +907,7 @@ export const platillosMenu = [
     precio: 7.00,
     descripcion: "Porción individual de camarones.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/chiken-finger-food.jpg"
   },
@@ -836,6 +918,7 @@ export const platillosMenu = [
     precio: 6.00,
     descripcion: "Tres piezas de chicken tenders. Combo por $10.00.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/chiken-finger-food.jpg"
   },
@@ -847,6 +930,7 @@ export const platillosMenu = [
     descripcion: "Seis piezas de chicken tenders. Combo por $12.00.",
     etiqueta: null,
     disponible: true,
+    popular: false,
     imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
@@ -857,6 +941,7 @@ export const platillosMenu = [
     descripcion: "Seis jalapeño poppers. Combo por $8.00.",
     etiqueta: null,
     disponible: true,
+    popular: false,
     imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
@@ -867,6 +952,7 @@ export const platillosMenu = [
     descripcion: "Seis bastones de queso mozzarella empanizados. Combo por $8.00.",
     etiqueta: null,
     disponible: true,
+    popular: false,
     imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
@@ -877,6 +963,7 @@ export const platillosMenu = [
     descripcion: "Quesadilla con pollo, tocino y salsa BBQ.",
     etiqueta: null,
     disponible: true,
+    popular: false,
     imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
@@ -887,6 +974,7 @@ export const platillosMenu = [
     descripcion: "Quesadilla de carne de res.",
     etiqueta: null,
     disponible: true,
+    popular: false,
     imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
@@ -897,6 +985,7 @@ export const platillosMenu = [
     descripcion: "Quesadilla de pollo.",
     etiqueta: null,
     disponible: true,
+    popular: false,
     imagen: "/fotos/chiken-finger-food.jpg"
   },
   {
@@ -906,6 +995,7 @@ export const platillosMenu = [
     precio: 5.00,
     descripcion: "Quesadilla clásica de queso.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/chiken-finger-food.jpg"
   },
@@ -916,6 +1006,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Ensalada con pollo a la plancha, cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/salads-sides.jpg"
   },
@@ -926,6 +1017,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Ensalada con pollo crujiente, cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/salads-sides.jpg"
   },
@@ -936,6 +1028,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Ensalada de jamón con cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/salads-sides.jpg"
   },
@@ -946,6 +1039,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Ensalada de pavo con cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/salads-sides.jpg"
   },
@@ -956,6 +1050,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Ensalada de atún con cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/salads-sides.jpg"
   },
@@ -966,6 +1061,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Ensalada Cobb con cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
     etiqueta: "Recomendado",
+    popular: false,
     disponible: true,
     imagen: "/fotos/salads-sides.jpg"
   },
@@ -976,6 +1072,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Ensalada con pollo teriyaki, cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/salads-sides.jpg"
   },
@@ -986,6 +1083,7 @@ export const platillosMenu = [
     precio: 8.50,
     descripcion: "Ensalada con pollo estilo búfalo, cebolla, tomate y queso cheddar rallado. Aderezos: 1000 Island, Ranch, Oriental, Italian o Chipotle Ranch.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/salads-sides.jpg"
   },
@@ -996,6 +1094,7 @@ export const platillosMenu = [
     precio: 6.00,
     descripcion: "Ensalada de vegetales tamaño grande con cebolla, tomate y queso cheddar rallado.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/salads-sides.jpg"
   },
@@ -1006,6 +1105,7 @@ export const platillosMenu = [
     precio: 3.00,
     descripcion: "Ensalada de vegetales tamaño chico con cebolla, tomate y queso cheddar rallado.",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/salads-sides.jpg"
   },
@@ -1016,6 +1116,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Bebida caliente tamaño 12 oz (16 oz disponible por $4.75).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/coffe-shakes.jpg"
   },
@@ -1026,6 +1127,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Bebida caliente con caramelo tamaño 12 oz (16 oz disponible por $4.75).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/coffe-shakes.jpg"
   },
@@ -1036,6 +1138,7 @@ export const platillosMenu = [
     precio: 2.75,
     descripcion: "Café americano caliente tamaño 12 oz (16 oz disponible por $3.00).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/coffe-shakes.jpg"
   },
@@ -1046,6 +1149,7 @@ export const platillosMenu = [
     precio: 1.75,
     descripcion: "Shot sencillo de espresso (extra shot disponible por $0.85).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/coffe-shakes.jpg"
   },
@@ -1056,6 +1160,7 @@ export const platillosMenu = [
     precio: 4.25,
     descripcion: "Bebida fría tamaño 16 oz (20 oz disponible por $5.00).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/coffe-shakes.jpg"
   },
@@ -1066,6 +1171,7 @@ export const platillosMenu = [
     precio: 4.25,
     descripcion: "Bebida fría con caramelo tamaño 16 oz (20 oz disponible por $5.00).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/coffe-shakes.jpg"
   },
@@ -1076,6 +1182,7 @@ export const platillosMenu = [
     precio: 4.50,
     descripcion: "Café licuado/frappé con chocolate blanco, chocolate oscuro o caramelo, tamaño 16 oz (20 oz por $5.50).",
     etiqueta: "Recomendado",
+    popular: false,
     disponible: true,
     imagen: "/fotos/coffe-shakes.jpg"
   },
@@ -1086,6 +1193,7 @@ export const platillosMenu = [
     precio: 2.75,
     descripcion: "Café americano frío tamaño 16 oz (20 oz disponible por $3.00).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/coffe-shakes.jpg"
   },
@@ -1096,6 +1204,7 @@ export const platillosMenu = [
     precio: 3.00,
     descripcion: "Chocolate caliente tamaño 16 oz (20 oz disponible por $4.00).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/coffe-shakes.jpg"
   },
@@ -1106,6 +1215,7 @@ export const platillosMenu = [
     precio: 1.25,
     descripcion: "Té caliente tamaño 16 oz (20 oz disponible por $1.50).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/coffe-shakes.jpg"
   },
@@ -1116,6 +1226,7 @@ export const platillosMenu = [
     precio: 2.50,
     descripcion: "Leche fría tamaño 16 oz (20 oz disponible por $3.00).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/coffe-shakes.jpg"
   },
@@ -1126,6 +1237,7 @@ export const platillosMenu = [
     precio: 4.00,
     descripcion: "Smoothie de fruta (mix berry, fresa, arándano, piña, plátano o mango), 16 oz (20 oz por $5.50; fruta extra +$0.50).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/coffe-shakes.jpg"
   },
@@ -1136,6 +1248,7 @@ export const platillosMenu = [
     precio: 4.50,
     descripcion: "Malteada de helado (mix berry, fresa, arándano, piña, plátano, mango, chocolate, vainilla, oreo o moca), 16 oz (20 oz por $5.50).",
     etiqueta: null,
+    popular: false,
     disponible: true,
     imagen: "/fotos/coffe-shakes.jpg"
   }
