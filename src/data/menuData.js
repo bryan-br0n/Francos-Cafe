@@ -40,7 +40,7 @@ export const platillosMenu = [
     etiqueta: null,
     popular: false,
     disponible: true,
-    imagen: "/fotos/category-breakfast.jpg"
+    imagen: "/fotos/2-eggs-2-pancakes.jpeg"
   },
   {
     id: 4,
@@ -51,7 +51,7 @@ export const platillosMenu = [
     etiqueta: null,
     popular: false,
     disponible: true,
-    imagen: "/fotos/category-breakfast.jpg"
+    imagen: "/fotos/2-eggs-any-style.jpeg"
   },
   {
     id: 5,
