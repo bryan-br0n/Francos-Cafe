@@ -456,7 +456,7 @@ export const platillosMenu = [
     precio: 6.50,
     descripcion: "Papas fritas cubiertas con queso y tocino.",
     etiqueta: null,
-    popular: false,
+    popular: true,
     disponible: true,
     imagen: "/fotos/hamburger.jpg"
   },
